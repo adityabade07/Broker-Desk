@@ -41,5 +41,4 @@ Vacancy reminders (30/15/7/0 days and overdue) and rental-agreement reminders (4
 - Password reset sends an email through Resend; set `RESEND_API_KEY`, `MAIL_FROM` and `APP_URL`.
 - Failed logins are limited to 20 per 15 minutes per IP address and 5 per account. The IP comes from `X-Forwarded-For`, so deploy behind a host that sets it (Vercel, Railway, Render do).
 
-## Not built yet
-Document uploads (agreements, ID proofs: waiting on the personal-data review), Playwright browser tests, error monitoring (Sentry), deployment and backup guide, per-record audit-log viewer.
+
