@@ -1,0 +1,37 @@
+{
+  "name": "broker-crm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "migrate": "tsx scripts/migrate.ts",
+    "create-admin": "tsx scripts/create-admin.ts",
+    "create-user": "tsx scripts/create-user.ts",
+    "reminders": "tsx scripts/run-reminders.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "@aws-sdk/s3-request-presigner": "^3.1178.0",
+    "@node-rs/argon2": "^2.0.2",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "next": "^15.5.29",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.15",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "s3rver": "^3.7.1",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.8"
+  }
+}
